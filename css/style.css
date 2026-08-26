@@ -1,3 +1,35 @@
-p{
-    color: red;
+body {
+    background-color: lavender; 
+    margin: 20px;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 16px;
+    color: #000080;
+}
+.destacado {
+    color: coral;
+    font-size: 32px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+#mi_lista {
+    border: 2px solid #DC143C;
+    padding: 15px 30px;
+    border-radius: 8px;
+    background-color: #F2EBE3;
+    width: fit-content;
+}
+a {
+    color: purple;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    transition: color 0.3s ease; 
+}
+
+a:hover {
+    color: #900c3f; 
+    text-decoration: underline;
 }
